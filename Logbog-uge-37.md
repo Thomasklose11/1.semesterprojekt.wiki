@@ -10,7 +10,7 @@
 
 **Forberedelse:** E-tiviteter indenfor problemorienteret projektarbejde. Oplæsning på semesterprojektet.
 
-**Dagsorden: **
+**Dagsorden:**
 
 * Præsentation
 
@@ -56,7 +56,7 @@
 
 **Forberedelse:** E-tiviteter indenfor problemorienteret projektarbejde. Oplæsning på semesterprojektet.
 
-**Dagsorden: **
+**Dagsorden:**
 
 * Præsentation
 
@@ -90,7 +90,7 @@
 
 **Tilstede:** Alle.
 
-**Referat: **
+**Referat:**
 * Fik introduceret os selv, og mødt gruppen
 * Fik introduceret vejleder og hans baggrund
 

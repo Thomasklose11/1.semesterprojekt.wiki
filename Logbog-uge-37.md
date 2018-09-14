@@ -82,7 +82,7 @@
 
 * Hvornår skal referatet være færdigt?
 
-* **Næste møde**
+* Næste møde
 
 * Forberedelse?
 

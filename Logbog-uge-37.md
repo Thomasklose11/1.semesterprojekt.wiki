@@ -106,8 +106,9 @@
 
 **Dagsorden:**
 * Udarbejde gruppekontrakt
+* Introducerer ideer
+* Nedskrive ideer (mindmap eller lignende)
 * Lave dagsorden til tirsdag d. 18, og sende denne  - til Jeppe
-* Idegenering
 
 **Tilstede:**
 

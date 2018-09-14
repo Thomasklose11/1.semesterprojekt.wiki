@@ -111,5 +111,9 @@
 * Lave dagsorden til tirsdag d. 18, og sende denne  - til Jeppe
 
 **Tilstede:**
+Alle
 
 **Referat:**
+Vi har udarbejdet foreløbig gruppekontrakt ud fra en skabelon fra et foregående år og det udleverede materiale fra Lone om vejlder- og samarbejdsaftaler.
+Vi har startet vores idegenerering og udviklet et mindmap med vores indledende ideer, fordelt over spilkoncepter og designideer.
+Vi har lavet dagsorden til tirsdag d. 18/09

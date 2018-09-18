@@ -38,7 +38,8 @@ Intet
 * Præsentation af mindmap og indledende idegenerering
 
 **Tilstede:** 
-*Alle
+
+* Alle
 **Referat:**
 
 * Vores gruppekontrakt er stort set færdig. Den skal lige rettes en smule til.

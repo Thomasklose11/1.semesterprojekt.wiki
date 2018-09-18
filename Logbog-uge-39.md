@@ -1,37 +1,49 @@
-Sted: Ø29-508-2
+# Gruppelog: Forslag til skabelon
 
-Tidspunkt:
+## *DATO OG UGE INDSÆTTES HER*
 
-Forberedelse:
+## Tirsdag - Projektarbejde
 
-Dagsorden:
+**Sted:** Ø29-508-2
 
-Tilstede:
+**Tidspunkt:**
 
-Referat:
+**Forberedelse:** 
 
-Tirsdag - Vejledermøde
-Sted: Ø29-508-2
+**Dagsorden:**
 
-Tidspunkt:
+**Tilstede:**
 
-Forberedelse:
+**Referat:** 
 
-Dagsorden:
 
-Tilstede:
 
-Referat:
+## Tirsdag - Vejledermøde
 
-Fredag - Projektarbejde
-Sted: Ø29.508.2
+**Sted:** Ø29-508-2
 
-Tidspunkt:
+**Tidspunkt:** 
 
-Forberedelse:
+**Forberedelse:** 
 
-Dagsorden:
 
-Tilstede:
+**Dagsorden:**
 
-Referat:
+
+**Tilstede:** 
+
+**Referat:**
+
+## Fredag - Projektarbejde
+
+**Sted:** Ø29.508.2
+
+**Tidspunkt:**
+
+**Forberedelse:** 
+
+**Dagsorden:**
+
+**Tilstede:**
+
+**Referat:**

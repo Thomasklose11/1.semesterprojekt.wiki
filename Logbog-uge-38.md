@@ -12,11 +12,13 @@
 
 **Dagsorden:**
 Opsummere sidste møde
-
+Opsummering af Belbin teamroller. 
 **Tilstede:**
+* Alle
 
 **Referat:** 
-
+* Gennemgang af nye ideer siden sidst - der var ikke noget nyt.
+*
 
 
 ## Tirsdag - Vejledermøde

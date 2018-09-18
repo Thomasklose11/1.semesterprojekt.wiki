@@ -20,6 +20,7 @@
 
 * Færdiggørelse af vejlederaftale
 * Belbin teamroller
+* Idegenerering ud fra de forberedte scenarier
 
 **Tilstede:**
 

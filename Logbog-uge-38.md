@@ -44,10 +44,13 @@ Intet
 
 **Referat:**
 
-* Vores gruppekontrakt er stort set færdig. Den skal lige rettes en smule til.
+* Vores gruppekontrakt er stort set færdig. Den skal lige rettes en smule til. Vejlederkontrakt skal laves seperat.
+
 * Jeppe foreslår at vi sætter os ned og finder på forskellige "historier" i spillet. 3 hver, så vi kan sammenligne historierne næste gang. Beskriv spiloplevelsen, som vi forestiller den.
 
-* 
+* Krav til spillet - Der er ikke noget der er for "vildt". Det handler ikke om at få indfriet alle kravene, men at vise at vi har styr på processen. Derfor er der reelt set ingen grænser for vores plan til spillet.
+
+*
 ## Fredag - Projektarbejde
 
 **Sted:** Ø29.508.2

@@ -38,9 +38,13 @@ Intet
 * Præsentation af mindmap og indledende idegenerering
 
 **Tilstede:** 
-
+*Alle
 **Referat:**
 
+* Vores gruppekontrakt er stort set færdig. Den skal lige rettes en smule til.
+* Jeppe foreslår at vi sætter os ned og finder på forskellige "historier" i spillet. 3 hver, så vi kan sammenligne historierne næste gang. Beskriv spiloplevelsen, som vi forestiller den.
+
+* 
 ## Fredag - Projektarbejde
 
 **Sted:** Ø29.508.2

@@ -1,6 +1,6 @@
 # Gruppelog: Forslag til skabelon
 
-## Uge 37 - 11/09/2018
+## *DATO OG UGE INDSÆTTES HER*
 
 ## Tirsdag - Projektarbejde
 

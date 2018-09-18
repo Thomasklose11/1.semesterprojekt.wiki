@@ -59,7 +59,11 @@ Intet
 
 **Forberedelse:** 
 
+
+
 **Dagsorden:**
+
+* Færdiggørelse af vejlederaftale
 
 **Tilstede:**
 

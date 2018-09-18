@@ -22,6 +22,7 @@
 * Belbin teamroller
 * Idegenerering ud fra de forberedte scenarier
 
+
 **Tilstede:**
 
 
@@ -31,10 +32,16 @@
 
 **Tidspunkt:** 
 
+*14:30
+
 **Forberedelse:** 
 
 
-**Dagsorden:**
+**Dagsorden:**¨
+
+* Præsentation af scenarier
+* Gennemgang af vejlederaftale
+* Problemformulering
 
 
 **Tilstede:** 

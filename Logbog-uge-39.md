@@ -19,6 +19,7 @@
 **Dagsorden:**
 
 * Færdiggørelse af vejlederaftale
+* Belbin teamroller
 
 **Tilstede:**
 

@@ -8,7 +8,7 @@
 
 **Tidspunkt:**
 
-* 
+* 10:15
 
 **Forberedelse:** 
 

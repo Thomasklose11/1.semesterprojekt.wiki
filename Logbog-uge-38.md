@@ -50,7 +50,7 @@ Intet
 
 * Krav til spillet - Der er ikke noget der er for "vildt". Det handler ikke om at få indfriet alle kravene, men at vise at vi har styr på processen. Derfor er der reelt set ingen grænser for vores plan til spillet.
 
-*
+* Vi er i følge Jeppe, godt med.
 ## Fredag - Projektarbejde
 
 **Sted:** Ø29.508.2

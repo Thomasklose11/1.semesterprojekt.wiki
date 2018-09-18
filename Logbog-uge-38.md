@@ -37,9 +37,10 @@ Intet
 * Hvad er kravene til spillet?
 * Præsentation af mindmap og indledende idegenerering
 
-**Tilstede:** 
+**Tilstede:**
 
 * Alle
+
 **Referat:**
 
 * Vores gruppekontrakt er stort set færdig. Den skal lige rettes en smule til.

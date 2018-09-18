@@ -59,7 +59,7 @@ Intet
 
 **Forberedelse:** 
 
-
+* Tænk over og skriv 3 forskellige scenarier ned fra spillet. Det kan være beskrivelser af alt der sker i spillet, i gennem 5-10 sekunder, under forskellige aktiviteter. 
 
 **Dagsorden:**
 

@@ -18,7 +18,8 @@ Opsummering af Belbin teamroller.
 
 **Referat:** 
 * Gennemgang af nye ideer siden sidst - der var ikke noget nyt.
-*
+* Tilretning af gruppekontrakt efter Jeppes kommentarer.
+* Udarbejdelse af vejlederaftale
 
 
 ## Tirsdag - Vejledermøde

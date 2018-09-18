@@ -11,7 +11,6 @@
 **Forberedelse:** 
 
 **Dagsorden:**
-Opsummere sidste møde
 
 **Tilstede:**
 

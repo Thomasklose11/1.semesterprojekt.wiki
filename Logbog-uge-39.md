@@ -31,10 +31,10 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 * Gruppens medlemmer tog hver især en Belbin test over nettet, for at lære hinanden bedre at kende.
    
   Idegerering: 
-* Gruppen læser hinandens ideer.
-* Scenarier, UI og mechanics er snakket igennem og der er kommet med forslag dertil.
-* Der er blevet lavet en indledning til gruppens historie til spiller World Of Zuul.
-* Der er blevet udarbejdet et map til spillet.
+* Gruppen læste hinandens ideer.
+* Scenarier, UI og mechanics blev snakket igennem og der er kommet med forslag dertil.
+* Der er blevet lavet en indledning til gruppens historie til spillet World Of Zuul.
+* Gruppen er påbegyndt at lave map til spillet.
 
 ## Tirsdag - Vejledermøde
 

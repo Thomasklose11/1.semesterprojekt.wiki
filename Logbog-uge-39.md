@@ -68,6 +68,7 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 * Problemformulering - De 5 hvorfor?? 
 * Hvorfor har vi valgt dette type spil? 
 * Gruppen skal begynde at tænke på vores problemformulering 
+* Gruppen skal begynde at tænke over beskrivelse af spillet efter problemformulering
 
 ## Fredag - Projektarbejde
 

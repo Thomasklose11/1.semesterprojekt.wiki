@@ -47,7 +47,7 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 **Forberedelse:** 
 
 
-**Dagsorden:**¨
+**Dagsorden:**
 
 * Præsentation af scenarier
 * Gennemgang af vejlederaftale

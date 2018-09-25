@@ -75,7 +75,7 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
-Kl. 8 (forbehold for ændring)
+Kl. 8
 
 **Forberedelse:** 
 * Morten skriver vores map ind i et tegneprogram

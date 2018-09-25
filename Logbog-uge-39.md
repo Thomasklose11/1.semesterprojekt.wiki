@@ -28,8 +28,8 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 
 **Referat:**
 * Vejlederaftale færdiggjord
-* Gruppens medlemmer tager hver især en Belbin test over nettet, for at lære hinanden bedre at kende.
-Idegerering: 
+* Gruppens medlemmer tog hver især en Belbin test over nettet, for at lære hinanden bedre at kende.
+   Idegerering: 
 * Gruppen læser hinandens ideer.
 * Scenarier, UI og mechanics er snakket igennem og der er kommet med forslag dertil.
 * Der er blevet lavet en indledning til gruppens historie til spiller World Of Zuul.

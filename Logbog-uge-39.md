@@ -75,12 +75,15 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
+Kl. 8 (forbehold for ændring)
 
 **Forberedelse:** 
 * Morten skriver vores map ind i et tegneprogram
+* Tænke over en problemformulering 
 
 **Dagsorden:**
-* Belbin roller 
+* Belbin roller
+* Problemformulering 
 
 **Tilstede:**
 

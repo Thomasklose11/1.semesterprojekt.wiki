@@ -59,6 +59,15 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 
 
 **Referat:**
+* Gennemgang vejlederaftale (Aftale er godkendt)
+* Gennemgang gruppekontrakt (Aftale er godkendt) 
+* Husk at redigere i aftalerne løbende hvis det nødvendigt
+* Gruppen fortalte om de spil scenarier som gruppen er kommet frem til
+* Gennemgang af vores koncept plan for spillet 
+* Visning af vores udkast til et map
+* Problemformulering - De 5 hvorfor?? 
+* Hvorfor har vi valgt dette type spil? 
+* Gruppen skal begynde at tænke på vores problemformulering 
 
 ## Fredag - Projektarbejde
 
@@ -67,8 +76,10 @@ Morten, Steffen, Thomas, Rene, (Mathias syg)
 **Tidspunkt:**
 
 **Forberedelse:** 
+* Morten skriver vores map ind i et tegneprogram
 
 **Dagsorden:**
+* Belbin roller 
 
 **Tilstede:**
 

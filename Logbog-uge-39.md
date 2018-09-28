@@ -86,5 +86,8 @@ Kl. 8
 * Problemformulering 
 
 **Tilstede:**
+Morten, Mathias, Steffen, Thomas og Rene
 
 **Referat:**
+* Vi har snakket belbin roller. Her har vi lært mere om hinanden.
+* Vi er startet op på problemformulering.  

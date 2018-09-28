@@ -89,5 +89,5 @@ Kl. 8
 Morten, Mathias, Steffen, Thomas og Rene
 
 **Referat:**
-* Vi har snakket belbin roller. Her har vi lært mere om hinanden.
+* Vi har snakket belbin roller. Hvor vi har lært mere om hinanden. (Processen er færdig for nu)
 * Vi er startet op på problemformulering.  

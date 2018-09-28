@@ -91,3 +91,4 @@ Morten, Mathias, Steffen, Thomas og Rene
 **Referat:**
 * Vi har snakket belbin roller. Hvor vi har lært mere om hinanden. (Processen er færdig for nu)
 * Vi er startet op på problemformulering.  
+* Vi har snakket om de 5 hvorfor'er

@@ -7,10 +7,15 @@
 **Sted:** Ø29-508-2
 
 **Tidspunkt:**
+Kl. 10 
 
 **Forberedelse:** 
+Alle laver de 5 hvorfor med henblik på problemformuleringen.
 
 **Dagsorden:**
+* De 5 hvorfor'er? 
+* Problemformulering
+* Kildekode 
 
 **Tilstede:**
 
@@ -28,7 +33,8 @@
 
 
 **Dagsorden:**
-
+* Problemformulering 
+* Evt. kildekode
 
 **Tilstede:** 
 

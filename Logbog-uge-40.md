@@ -28,7 +28,7 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
   undersøge interessen for eksemplerne på world of zuul fra mentornes 1. semester projekt.
 * Gruppen har valgt at udskyde punktet "kildekode" fra dagsorden grundet arbejde med problemformuleringen. 
 * Udarbejdet aktørmodel
-* udarbejdet problemtrø
+* udarbejdet problemtræ
 
 ## Tirsdag - Vejledermøde
 
@@ -47,19 +47,33 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Survey skema
 * Gennemgå problemanalyse
 
-**Tilstede:** 
+**Tilstede: Morten, Mathias, Steffen, Rene, Thomas og Jeppe** 
 
 **Referat:**
+* Forkert hvorfor: vores forståelse af de 5 hvorfor'er var ikke korrekt. vi stiller ikke de rigtige hvorfor spørgsmål.
+* Nyt problem: "Der er for mange lineær spil" med bred målgruppe.
+* Metoder: hvilke metoder har vi brugt. alle metoderne skal stå i projektgrundlaget (beskriv metoderne en for en og 
+  hvorfor vi bruger dem).
+* Vores poster skal beskrive vores projektgrundlag
+* tirsdag d. 12 skal vi ikke tilkalde Jeppe til vejledermøde
 
-## Fredag - Projektarbejde
+## 4/10-18
 
-**Sted:** Ø29.508.2
+## Torsdag - Projektarbejde
 
-**Tidspunkt:**
+**Sted:** Hovedindgang til TEK
 
-**Forberedelse:** 
+**Tidspunkt: ** 10:15
+
+**Forberedelse:** Undersøg hvad forskellen er på lineær og ikke lineær spil 
 
 **Dagsorden:**
+* Plakat
+* Projektgrundlag
+* Problem analyse
+* Problemformulering
+* Metoder
+* Tidsplan
 
 **Tilstede:**
 

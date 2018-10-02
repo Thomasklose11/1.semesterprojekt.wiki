@@ -26,7 +26,9 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Centralt problem indtilvidere: Mangel på softwareingeniører i industrien.
 * SurveyMonkey: gruppen har lavet et spørgeskema til de andre studerende på på 1. semester softwareingeniør, for at 
   undersøge interessen for eksemplerne på world of zuul fra mentornes 1. semester projekt.
-* gruppen har valgt at udskyde punktet "kildekode" fra dagsorden grundet arbejde med problemformuleringen. 
+* Gruppen har valgt at udskyde punktet "kildekode" fra dagsorden grundet arbejde med problemformuleringen. 
+* Udarbejdet aktørmodel
+* udarbejdet problemtrø
 
 ## Tirsdag - Vejledermøde
 
@@ -40,6 +42,10 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Problemformulering 
 * Evt. kildekode
 * snakke om postersession
+* Aktørmodel
+* Problemtræ
+* Survey skema
+* Gennemgå problemanalyse
 
 **Tilstede:** 
 

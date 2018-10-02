@@ -17,7 +17,7 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Problemformulering
 * Kildekode 
 
-**Tilstede:**
+**Tilstede: Steffen, Mathias, Rene, Morten og Thomas**
 
 **Referat:** 
 

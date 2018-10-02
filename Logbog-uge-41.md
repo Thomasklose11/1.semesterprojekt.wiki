@@ -1,0 +1,51 @@
+# Gruppelog: Forslag til skabelon
+
+## 09/10-18*
+
+## Tirsdag - Projektarbejde
+
+**Sted:** Ø29-508-2
+
+**Tidspunkt:** 
+
+**Forberedelse:** 
+
+**Dagsorden:**
+ * Postersession kl. 13-16
+
+**Tilstede:**
+
+**Referat:** 
+
+
+
+## Tirsdag - Vejledermøde
+
+**Sted:** Ø29-508-2
+
+**Tidspunkt:** 
+
+**Forberedelse:** 
+
+
+**Dagsorden:**
+*  
+* 
+
+**Tilstede:** 
+
+**Referat:**
+
+## Fredag - Projektarbejde
+
+**Sted:** Ø29.508.2
+
+**Tidspunkt:**
+
+**Forberedelse:** 
+
+**Dagsorden:**
+
+**Tilstede:**
+
+**Referat:**

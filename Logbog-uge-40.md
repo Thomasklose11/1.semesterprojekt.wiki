@@ -54,8 +54,8 @@ Alle + Jeppe
 **Referat:**
 * Forkert hvorfor: vores forståelse af de 5 hvorfor'er var ikke korrekt. vi stiller ikke de rigtige hvorfor spørgsmål.
 * Nyt problem: "Der er for mange lineær spil" med bred målgruppe.
-  vi havde hoveddsagligt valgt at vi ville arbejde med frafald fra første semester, men efter at have snakket med vejleder 
-  har vi fundet frem til at at vi vil beskæftige os med lineær spil.
+  vi havde hovedsagligt valgt at vi ville arbejde med frafald fra første semester, men efter at have snakket med vejleder 
+  har vi fundet frem til at vi vil beskæftige os med lineær spil.
 * Metoder: hvilke metoder har vi brugt. alle metoderne skal stå i projektgrundlaget (beskriv metoderne en for en og 
   hvorfor vi bruger dem).
 * Vores poster skal beskrive vores projektgrundlag

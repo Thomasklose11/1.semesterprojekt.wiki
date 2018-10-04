@@ -6,8 +6,7 @@
 
 **Sted:** Ø29-508-2
 
-**Tidspunkt:**
-Kl. 10 
+**Tidspunkt: Kl. 10 **
 
 **Forberedelse:** 
 Alle laver de 5 hvorfor med henblik på problemformuleringen.

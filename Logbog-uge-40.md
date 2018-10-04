@@ -25,11 +25,10 @@ Alle
     - overskrifter: lave et anderledes spil. lave et spil hvor man kommer væk fra hverdagen. lave et spil for stresset 
       hvor de kan afstresse. Lave et spil der er spændende.
 * Centralt problem indtilvidere: Mangel på softwareingeniører i industrien.
-* SurveyMonkey: gruppen har lavet et spørgeskema til de andre studerende på på 1. semester softwareingeniør, for at 
-  undersøge interessen for eksemplerne på world of zuul fra mentornes 1. semester projekt.
+* SurveyMonkey: gruppen har snakket om at lave et spørgeskema til de andre studerende på på 1. semester softwareingeniør, for at undersøge interessen for eksemplerne på world of zuul fra mentornes 1. semester projekt.
 * Gruppen har valgt at udskyde punktet "kildekode" fra dagsorden grundet arbejde med problemformuleringen. 
-* Udarbejdet aktørmodel
-* udarbejdet problemtræ
+* Udarbejdet aktørmodel til problemet "mangel på softwareingeniører i industrien"
+* udarbejdet problemtræ til problemet "mangel på softwareingeniører i industrien"
 
 ## Tirsdag - Vejledermøde
 
@@ -58,8 +57,8 @@ Alle + Jeppe
   har vi fundet frem til at vi vil beskæftige os med lineær spil.
 * Metoder: hvilke metoder har vi brugt. alle metoderne skal stå i projektgrundlaget (beskriv metoderne en for en og 
   hvorfor vi bruger dem).
-* Vores poster skal beskrive vores projektgrundlag
-* tirsdag d. 12 skal vi ikke tilkalde Jeppe til vejledermøde
+* Vores poster skal beskrive vores projektgrundlag.
+* tirsdag d. 12 skal vi ikke tilkalde Jeppe til vejledermøde.
 
 ## 4/10-18
 
@@ -84,5 +83,5 @@ Alle
 
 **Referat:**
 * gruppen har snakket om lineær og ikke lineær spil, hvad forskellen er på de to.
-* Centralt problem: der er for mange lineær spil
-* gruppen har udarbejdet en problemanalyse.
+* gruppen havde svært ved og brugte rigtig lang tid på at komme frem til et centralt problem.  
+* gruppen har udarbejdet en problemanalyse ud fra det nye problem, herunder problemtræ og aktørmodel.

@@ -17,7 +17,8 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Problemformulering
 * Kildekode (udskudt) 
 
-**Tilstede: Steffen, Mathias, Rene, Morten og Thomas**
+**Tilstede:**
+Alle
 
 **Referat:** 
 * Gruppens medlemmer præsenterede hver deres 5 hvorfor'er for hinanden. Vi er kommet lidt nærmere vores endelig problem.

@@ -47,11 +47,14 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Survey skema
 * Gennemgå problemanalyse
 
-**Tilstede: Morten, Mathias, Steffen, Rene, Thomas og Jeppe** 
+**Tilstede:**
+Alle + Jeppe 
 
 **Referat:**
 * Forkert hvorfor: vores forståelse af de 5 hvorfor'er var ikke korrekt. vi stiller ikke de rigtige hvorfor spørgsmål.
 * Nyt problem: "Der er for mange lineær spil" med bred målgruppe.
+  vi havde hoveddsagligt valgt at vi ville arbejde med frafald fra første semester, men efter at have snakket med vejleder 
+  har vi fundet frem til at at vi vil beskæftige os med lineær spil.
 * Metoder: hvilke metoder har vi brugt. alle metoderne skal stå i projektgrundlaget (beskriv metoderne en for en og 
   hvorfor vi bruger dem).
 * Vores poster skal beskrive vores projektgrundlag
@@ -76,5 +79,9 @@ Alle laver de 5 hvorfor med henblik på problemformuleringen.
 * Tidsplan
 
 **Tilstede:**
+Alle 
 
 **Referat:**
+* gruppen har snakket om lineær og ikke lineær spil, hvad forskellen er på de to.
+* Centralt problem: der er for mange lineær spil
+* gruppen har udarbejdet en problemanalyse.

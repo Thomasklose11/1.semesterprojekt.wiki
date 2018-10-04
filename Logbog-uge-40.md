@@ -67,7 +67,7 @@ Alle + Jeppe
 **Sted:** Hovedindgang til TEK
 
 **Tidspunkt: ** 
-10:15
+ 10:15
 
 **Forberedelse:** Undersøg hvad forskellen er på lineær og ikke lineær spil 
 

@@ -6,7 +6,7 @@
 
 **Sted:** Ø29-508-2
 
-**Tidspunkt: 10:00**
+**Tidspunkt:** 10:00
 
 **Forberedelse:** 
 Alle laver de 5 hvorfor med henblik på problemformuleringen.
@@ -33,7 +33,7 @@ Alle
 
 **Sted:** Ø29-508-2
 
-**Tidspunkt: 14:30** 
+**Tidspunkt:** 14:30 
 
 **Forberedelse:** 
 
@@ -65,7 +65,7 @@ Alle + Jeppe
 
 **Sted:** Hovedindgang til TEK
 
-**Tidspunkt: 10:15** 
+**Tidspunkt:** 10:15 
 
 **Forberedelse:** Undersøg hvad forskellen er på lineær og ikke lineær spil 
 

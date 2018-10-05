@@ -76,11 +76,21 @@ Alle + Jeppe
 * Problemformulering
 * Metoder
 * Tidsplan
-
+ 
 **Tilstede:**
 Alle 
 
 **Referat:**
-* gruppen har snakket om lineær og ikke lineær spil, hvad forskellen er på de to.
-* gruppen havde svært ved og brugte rigtig lang tid på at komme frem til et centralt problem.  
-* gruppen har udarbejdet en problemanalyse ud fra det nye problem, herunder problemtræ og aktørmodel.
+* Gruppen har snakket om lineær og ikke-lineær spil, hvad forskellen er på de to.
+* Gruppen havde svært ved at finde frem til et centralt problem.  
+* Gruppen har udarbejdet en problemanalyse ud fra det nye problem, herunder problemtræ og aktørmodel.
+* Gruppen har udarbejdet en problemformulering på baggrund af problemanalysen og det centrale problem.
+* Gruppen har udarbejdet titelblad.
+
+##7/10-18
+
+##Søndag - Projektarbejde
+
+**Sted** Discord
+
+**Tidspunkt** Aften

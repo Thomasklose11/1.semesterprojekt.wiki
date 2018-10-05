@@ -91,6 +91,6 @@ Alle
 
 ##Søndag - Projektarbejde
 
-**Sted** Discord
+**Sted:** Discord
 
-**Tidspunkt** Aften
+**Tidspunkt:** Aften

@@ -1,6 +1,6 @@
 # Gruppelog: Forslag til skabelon
 
-## 09/10-18*
+## 09/10-18
 
 ## Tirsdag - Projektarbejde
 

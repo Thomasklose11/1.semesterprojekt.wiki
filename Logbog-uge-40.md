@@ -87,9 +87,9 @@ Alle
 * Gruppen har udarbejdet en problemformulering på baggrund af problemanalysen og det centrale problem.
 * Gruppen har udarbejdet titelblad.
 
-##7/10-18
+## 7/10-18
 
-##Søndag - Projektarbejde
+## Søndag - Projektarbejde
 
 **Sted:** Discord
 

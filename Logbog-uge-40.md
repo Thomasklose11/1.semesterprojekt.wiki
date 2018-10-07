@@ -93,4 +93,10 @@ Alle
 
 **Sted:** Discord
 
-**Tidspunkt:** Aften
+**Tidspunkt:** 18:20
+
+**Dagsorden:**
+
+**Tilstede**
+
+**Referat**

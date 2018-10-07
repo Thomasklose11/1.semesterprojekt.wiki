@@ -97,6 +97,6 @@ Alle
 
 **Dagsorden:**
 
-**Tilstede**
+**Tilstede:**
 
-**Referat**
+**Referat:**

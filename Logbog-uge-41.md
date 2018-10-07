@@ -2,7 +2,7 @@
 
 ## Tirsdag - Projektarbejde
 
-**Sted: Hovedindgangen til TEK**
+**Sted:** Hovedindgangen til TEK
 
 **Tidspunkt:** 12:00
 

@@ -1,6 +1,6 @@
 ## 08/10-18
 
-## Tirsdag - Projektarbejde
+## Mandag - Projektarbejde
 
 **Sted:** Hovedindgangen til TEK
 

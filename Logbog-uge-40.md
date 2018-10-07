@@ -96,7 +96,7 @@ Alle
 **Tidspunkt:** 18:20
 
 **Dagsorden:**
-Få står på plan til plakat 
+Få styr på plan til plakat 
 
 **Referat:**
 Gruppen blev enige om at mødes mandag 8/10-2018 kl. 12:00 - der skal gruppen have styr på motivationafsnittet, hvordan plakatten skal se ud, roller og evt. kommentar på projektgrundlaget fra Renes kæreste. 

@@ -2,64 +2,62 @@
 
 ## Mandag - Projektarbejde
 
-**Sted:** Hovedindgangen til TEK
+*Sted:* Ved siden af U160 (Plads A) til 12:30, Plads A var booket der fra, så vi flyttede os til en anden plads i et lokale længere nede.
 
-**Tidspunkt:** 12:00
+*Tidspunkt:* 11:00
 
-**Dagsorden:**
+*Tilstede:* Morten, Thomas, Rene og Steffen.
+
+*Dagsorden:*
 * Motivation
 * Plakat
 * Roller
 * Kommentar på projektgrundlaget
 
-**Referat:**
+*Roller fordeles:* Steffen er Referent, Rene er Ordstyrer, Morten Præsenterer, Mathias præsenterer, Thomas er Feedbacker.
+
+*Referat:*
+* Vi starter med at gå de rettelser til projektgrundlaget, som Lone har givet os, igennem.
+* Derefter har vi snakket om motivation, og bla. sendt endnu et spørgsmål til Lone.
+* Vi fordelte roller til postersession.
+* Vi lavede en skitse af plakaten.
+
+
 
 ## 09/10-18
 
 ## Tirsdag - Projektarbejde
 
-**Sted:** Ø29-508-2
+*Sted:* Ø29-508-2
 
-**Tidspunkt:** 
+*Tidspunkt:* Gruppen mødes kl: 13:00
 
-**Forberedelse:** 
+*Forberedelse:* Ingen forberedelse.
 
-**Dagsorden:**
- * Postersession kl. 13-16
+*Dagsorden:*
+ * Forberedelse til midtvejsevaluering
+ * Postersession kl. 15:00 - 18:00 i U161
 
-**Tilstede:**
+*Tilstede:*
 
-**Referat:** 
+*Referat:* 
 
 
 
 ## Tirsdag - Vejledermøde
 
-**Sted:** Ø29-508-2
-
-**Tidspunkt:** 
-
-**Forberedelse:** 
-
-
-**Dagsorden:**
-*  
-* 
-
-**Tilstede:** 
-
-**Referat:**
+Der er ikke vejledermøde tirsdag den 09-10-2018 da der er postersession.
 
 ## Fredag - Projektarbejde
 
-**Sted:** Ø29.508.2
+*Sted:* Ø29.508.2
 
-**Tidspunkt:**
+*Tidspunkt:*
 
-**Forberedelse:** 
+*Forberedelse:* 
 
-**Dagsorden:**
+*Dagsorden:*
 
-**Tilstede:**
+*Tilstede:*
 
-**Referat:**
+*Referat:*

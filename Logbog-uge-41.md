@@ -52,11 +52,11 @@ Der er ikke vejledermøde tirsdag den 09-10-2018 da der er postersession.
 
 *Sted:* Ø29.508.2
 
-*Tidspunkt:*
+*Tidspunkt:* 09:00
 
-*Forberedelse:* 
+*Forberedelse:* Ingen
 
-*Dagsorden:*
+*Dagsorden:* Rettelse af projektgrundlag - feedback
 
 *Tilstede:*
 

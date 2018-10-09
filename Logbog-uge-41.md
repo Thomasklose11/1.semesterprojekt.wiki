@@ -28,7 +28,7 @@
 
 ## Tirsdag - Projektarbejde
 
-*Sted:* Ø29-508-2
+*Sted:* Gruppelokale ved siden af U164
 
 *Tidspunkt:* Gruppen mødes kl: 13:00
 
@@ -38,7 +38,7 @@
  * Forberedelse til midtvejsevaluering
  * Postersession kl. 15:00 - 18:00 i U161
 
-*Tilstede:*
+*Tilstede:* Rene, Thomas, Mathias, Morten og Steffen
 
 *Referat:* 
 

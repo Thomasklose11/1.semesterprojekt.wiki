@@ -41,7 +41,7 @@
 *Tilstede:* Rene, Thomas, Mathias, Morten og Steffen
 
 *Referat:* 
-
+* Vi har snakket om, og skrevet på det online dokument, forbedringer til Semesterprojektet og det online kursus, som forberedelse til midtvejsevalueringen.
 
 
 ## Tirsdag - Vejledermøde

@@ -58,6 +58,10 @@ Der er ikke vejledermøde tirsdag den 09-10-2018 da der er postersession.
 
 *Dagsorden:* Rettelse af projektgrundlag - feedback
 
-*Tilstede:*
+*Tilstede:* Morten, Mathias, Thomas, Rene og Steffen
 
-*Referat:*
+*Referat:* 
+* Vi starter med at udarbejde vores tidsplan til projektgrundlaget. 
+* Derefter tilføjer vi vores motivation for projektet, på projektgrundlaget. 
+* Vi har også opdateret vores spørgsmål til problemformuleringen. 
+* Vi uddyber vores metode sektion i projektgrundlaget. 

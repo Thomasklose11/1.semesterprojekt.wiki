@@ -20,7 +20,8 @@
 * Kortlægning over resten af spillet er blevet færdiggjort
 * System med med nøgler er indført i konceptet
 * Planlagt hvilke elementer der skal med i 1. iteration af spillet
-* 
+* Kiggede på rettelser til projektgrundlaget
+* Færdiggjort historie i grove træk
 
 
 

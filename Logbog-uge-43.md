@@ -69,6 +69,8 @@ Kodning:
 12:00
 
 **Forberedelse:** 
+Kig på koden
+Rentegn kortet
 
 **Dagsorden:**
 * Prioritere funktioner

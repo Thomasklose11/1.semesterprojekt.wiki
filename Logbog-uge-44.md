@@ -7,10 +7,14 @@
 **Sted:** Ø29-508-2
 
 **Tidspunkt:**
+8:00
 
 **Forberedelse:** 
+Kig på koden
 
 **Dagsorden:**
+* Prioritere funktioner
+* Rette projekgrundlag
 
 **Tilstede:**
 
@@ -40,7 +44,9 @@
 
 **Tidspunkt:**
 
+
 **Forberedelse:** 
+Rentegn kortet
 
 **Dagsorden:**
 

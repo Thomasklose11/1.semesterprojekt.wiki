@@ -17,9 +17,11 @@ Kig på koden
 * Rette projekgrundlag
 
 **Tilstede:**
+Alle
 
 **Referat:** 
-
+* prioriteret funktioner 
+* Snakket om hvordan opsamling af ting samt highscore skal kodes helt konkret.
 
 
 ## Tirsdag - Vejledermøde

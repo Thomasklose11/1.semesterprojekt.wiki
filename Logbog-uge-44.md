@@ -28,7 +28,8 @@ Alle
 
 ## Tirsdag - Vejledermøde
 
-**Sted:** Ø29-508-2
+**Sted:** 
+* Ø29-508-2
 
 **Tidspunkt:** 
 * 14:30
@@ -43,22 +44,28 @@ Alle
 **Tilstede:** 
 * Alle
 
-**Referat:**¨
+**Referat:**
 
 * Projektgrundlag er godkendt af Jeppe - dog med lidt rettelser i underspørgsmål i problemformuleringen.
-* 
+* Det er en god ide at snakke tingene i backloggen i gennem, så man altid kan gå i gang.
+* Tænk over metoder til test af kode
+* Floors skal inddeles i klasser/objekter
 
 ## Fredag - Projektarbejde
 
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
-
+* 8:30
 
 **Forberedelse:** 
 Rentegn kortet
 
 **Dagsorden:**
+* Kodning
+* Resten af rum-beskrivelser skal laves
+* Følg backloggen
+
 
 **Tilstede:**
 

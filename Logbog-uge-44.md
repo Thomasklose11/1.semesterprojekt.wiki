@@ -22,6 +22,7 @@ Alle
 **Referat:** 
 * prioriteret funktioner 
 * Snakket om hvordan opsamling af ting samt highscore skal kodes helt konkret.
+* Problemformulering er blevet rettet til ud fra feedback fra Jeppe.
 
 
 ## Tirsdag - Vejledermøde

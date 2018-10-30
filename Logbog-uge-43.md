@@ -77,6 +77,7 @@ Rentegn kortet
 * Rette projekgrundlag
 
 **Tilstede:**
-
+* Ingen
 
 **Referat:**
+Vi besluttede at mødes ekstra længe tirsdag istedet

@@ -1,6 +1,6 @@
 # Gruppelog: Forslag til skabelon
 
-## Uge 44
+## 30/10-18
 
 ## Tirsdag - Projektarbejde
 

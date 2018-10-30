@@ -23,6 +23,7 @@ Alle
 * prioriteret funktioner 
 * Snakket om hvordan opsamling af ting samt highscore skal kodes helt konkret.
 * Problemformulering er blevet rettet til ud fra feedback fra Jeppe.
+* Rum og rumbeskrivelser er påbegyndt
 
 
 ## Tirsdag - Vejledermøde
@@ -30,16 +31,22 @@ Alle
 **Sted:** Ø29-508-2
 
 **Tidspunkt:** 
+* 14:30
 
 **Forberedelse:** 
-
+* Intet
 
 **Dagsorden:**
-
+* Spørgsmål til kodning
+* Forbedring af projektgrundlag
 
 **Tilstede:** 
+* Alle
 
-**Referat:**
+**Referat:**¨
+
+* Projektgrundlag er godkendt af Jeppe - dog med lidt rettelser i underspørgsmål i problemformuleringen.
+* 
 
 ## Fredag - Projektarbejde
 

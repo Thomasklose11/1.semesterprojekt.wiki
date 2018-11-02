@@ -71,5 +71,6 @@ Rentegn kortet
 * Alle
 
 **Referat:**
-* Kanban board er lavet
+* Kanban board er sat op.
 * Backlog er overført til Kanban board og der er aftalt priorteringer.
+* Vi har haft mange problemer med github men har fået det til at virke igen.

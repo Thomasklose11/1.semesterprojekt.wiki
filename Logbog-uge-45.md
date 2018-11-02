@@ -4,7 +4,7 @@
 
 ## Mandag - Projektarbejde
 
-**Sted:** Ø29-508-2
+**Sted:** TEK Projektrum 1.096 Ø32-511-2
 
 **Tidspunkt:**
 * 10:00

@@ -68,5 +68,8 @@ Rentegn kortet
 
 
 **Tilstede:**
+* Alle
 
 **Referat:**
+* Kanban board er lavet
+* Backlog er overført til Kanban board og der er aftalt priorteringer.

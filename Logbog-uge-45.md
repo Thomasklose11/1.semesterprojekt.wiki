@@ -2,12 +2,12 @@
 
 ## *05/11/2018*
 
-## Tirsdag - Projektarbejde
+## Mandag - Projektarbejde
 
 **Sted:** Ø29-508-2
 
 **Tidspunkt:**
-* 8:30
+* 10:00
 
 **Forberedelse:** 
 * Vi skal tænke på hvilket emne vi vil arbejde med.

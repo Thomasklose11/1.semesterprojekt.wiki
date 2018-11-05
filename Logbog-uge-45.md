@@ -31,10 +31,14 @@
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
+*Kl. 12
 
 **Forberedelse:** 
+Steffen får kigget kode igennem, så han er up to date.
 
 **Dagsorden:**
+* Færdiggørelse låste rum
+* Slutning på spil
 
 **Tilstede:**
 

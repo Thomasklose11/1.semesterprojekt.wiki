@@ -26,6 +26,20 @@
 * Låse og åbne døre
 * Tilføje oprettelse af rum til fil
 
+## Tirsdag - Projektarbejde
+
+**Sted:** Ø29.508.2
+
+**Tidspunkt:**
+
+**Forberedelse:** 
+
+**Dagsorden:**
+
+**Tilstede:**
+
+**Referat:**
+
 ## Tirsdag - Vejledermøde
 
 **Sted:** Ø29-508-2

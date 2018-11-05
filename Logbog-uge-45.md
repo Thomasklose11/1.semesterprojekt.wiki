@@ -16,10 +16,15 @@
 * Kode
 
 **Tilstede:**
+* Morten, Mathias, Thomas og Rene
 
 **Referat:** 
+* færdiggjord følgende:
+* Inventory, samle objekter op, Highscore, samle bonus objekter op.
 
-
+* Er i gang:
+* Låse og åbne døre
+* Tilføje oprettelse af rum til fil
 
 ## Tirsdag - Vejledermøde
 

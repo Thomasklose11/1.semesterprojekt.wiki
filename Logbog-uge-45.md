@@ -19,10 +19,10 @@
 * Morten, Mathias, Thomas og Rene
 
 **Referat:** 
-* færdiggjord følgende:
+* Færdiggjord følgende:
 * Inventory, samle objekter op, Highscore, samle bonus objekter op.
 
-* Er i gang:
+* I gang:
 * Låse og åbne døre
 * Tilføje oprettelse af rum til fil
 

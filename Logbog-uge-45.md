@@ -23,7 +23,7 @@
 * Inventory, samle objekter op, Highscore, samle bonus objekter op.
 
 * I gang:
-* Låse og åbne døre
+* Låse og åbne døre - Det er nu muligt at låse døre
 * Tilføje oprettelse af rum til fil
 
 ## Tirsdag - Projektarbejde

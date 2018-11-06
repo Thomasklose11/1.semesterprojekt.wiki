@@ -41,8 +41,12 @@ Steffen får kigget kode igennem, så han er up to date.
 * Slutning på spil
 
 **Tilstede:**
+* Morten, Mathias, Thomas og Rene
 
 **Referat:**
+* Bøvl med github
+* Bøvl med kode (lock room)
+* Highscore
 
 ## Tirsdag - Vejledermøde
 

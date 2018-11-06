@@ -46,7 +46,8 @@ Steffen får kigget kode igennem, så han er up to date.
 **Referat:**
 * Bøvl med github
 * Bøvl med kode (lock room)
-* Highscore
+* Highscore tilføjet
+*
 
 ## Tirsdag - Vejledermøde
 

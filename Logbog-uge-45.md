@@ -52,9 +52,10 @@ Steffen får kigget kode igennem, så han er up to date.
 
 **Forberedelse:** 
 
-
 **Dagsorden:**
-
+* Udkast - Hvor langt skal der være? 
+* Midtvejsseminar
+* Kode - filer
 
 **Tilstede:** 
 

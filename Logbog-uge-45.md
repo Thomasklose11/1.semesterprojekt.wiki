@@ -54,7 +54,7 @@ Steffen får kigget kode igennem, så han er up to date.
 **Sted:** Ø29-508-2
 
 **Tidspunkt:** 
-
+*14.30
 **Forberedelse:** 
 
 **Dagsorden:**
@@ -64,8 +64,26 @@ Steffen får kigget kode igennem, så han er up to date.
 * Kode - filer
 
 **Tilstede:** 
+* Morten, Mathias, Thomas og Rene
 
 **Referat:**
+* Tekst fil:
+-Parameter skal ligges i en fil.
+-Giv exits et id.
+
+* Udkast:
+-Vigtigt at få så meget så meget med som muligt, mest for vores egen skyld.
+
+* Midtvejsseminar
+- Forkæl om først udkast
+- Fortælle fx. inventory
+- Fortælle fx. de 3 første rum i spillet
+- Ellers bare hvad vi vil fortælle om vores spil
+
+* Github
+- Kun commite Java klasser
+
+* Få lavede separate klasser for inventory, highscore osv..
 
 ## Fredag - Projektarbejde
 

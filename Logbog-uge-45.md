@@ -55,6 +55,7 @@ Steffen får kigget kode igennem, så han er up to date.
 **Dagsorden:**
 * Udkast - Hvor langt skal der være? 
 * Midtvejsseminar
+* Github
 * Kode - filer
 
 **Tilstede:** 

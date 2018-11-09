@@ -85,16 +85,37 @@ Steffen får kigget kode igennem, så han er up to date.
 
 * Få lavede separate klasser for inventory, highscore osv..
 
+## Torsdag - Projektarbejde
+
+**Sted:** ø-604-0
+
+**Tidspunkt:**
+16.00
+**Forberedelse:** 
+
+**Dagsorden:**
+Færdiggørelse af:
+Gåder, slutning af spillet, låste døre
+**Tilstede:**
+Alle
+**Referat:**
+Slutning og låste døre færdige.
+Gåder ikke færdig
+
 ## Fredag - Projektarbejde
 
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
+8.00
 
 **Forberedelse:** 
 
 **Dagsorden:**
+* Merch koder sammen
+* Rapport påbegyndes
 
 **Tilstede:**
-
+Alle
 **Referat:**
+* Merch alle versioner

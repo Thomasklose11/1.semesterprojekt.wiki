@@ -118,6 +118,7 @@ Alle
 **Dagsorden:**
 * Merch koder sammen
 * Rapport påbegyndes
+* Gåder implementeres
 
 **Tilstede:**
 Alle
@@ -127,3 +128,4 @@ Alle
 * Merch kode sammen
 * Overblik over hvad vi skal have med i rapportens første udgave
 * Fordelt rapport opgaver til weekenden 
+* implementering af gåder

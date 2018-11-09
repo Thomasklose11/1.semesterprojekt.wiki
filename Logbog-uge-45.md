@@ -91,13 +91,16 @@ Steffen får kigget kode igennem, så han er up to date.
 
 **Tidspunkt:**
 16.00
+
 **Forberedelse:** 
 
 **Dagsorden:**
 Færdiggørelse af:
 Gåder, slutning af spillet, låste døre
+
 **Tilstede:**
 Alle
+
 **Referat:**
 *Slutning og låste døre færdige.
 *Gåder ikke færdig

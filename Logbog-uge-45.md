@@ -121,5 +121,7 @@ Alle
 
 **Tilstede:**
 Alle
+
+
 **Referat:**
 * Merch alle versioner

@@ -85,22 +85,6 @@ Steffen får kigget kode igennem, så han er up to date.
 
 * Få lavede separate klasser for inventory, highscore osv..
 
-## Torsdag - Projektarbejde
-
-**Sted:** ø-604-0
-
-**Tidspunkt:**
-16.00
-**Forberedelse:** 
-
-**Dagsorden:**
-Færdiggørelse af:
-Gåder, slutning af spillet, låste døre
-**Tilstede:**
-Alle
-**Referat:**
-*Slutning og låste døre færdige.
-*Gåder ikke færdig
 
 ## Fredag - Projektarbejde
 

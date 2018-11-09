@@ -99,8 +99,8 @@ Gåder, slutning af spillet, låste døre
 **Tilstede:**
 Alle
 **Referat:**
-Slutning og låste døre færdige.
-Gåder ikke færdig
+*Slutning og låste døre færdige.
+*Gåder ikke færdig
 
 ## Fredag - Projektarbejde
 

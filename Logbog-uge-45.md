@@ -124,4 +124,6 @@ Alle
 
 
 **Referat:**
-* Merch alle versioner
+* Merch kode sammen
+* Overblik over hvad vi skal have med i rapportens første udgave
+* Fordelt rapport opgaver til weekenden 

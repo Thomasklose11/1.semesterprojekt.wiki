@@ -1,12 +1,11 @@
 ## Uge 46
 
-## Tirsdag - Midtvejsseminar
+## Tirsdag - projektarbejde
 
 **Sted:** 
 * U26
 
-**Tidspunkt:**
-* 9-13
+**Tidspunkt:** 11:00
 
 **Forberedelse:** 
 * Alle laver de punkter de er blevet tildelt til rapport. Frist søndag kl. 18
@@ -14,12 +13,13 @@
 **Dagsorden:**
 
 **Tilstede:**
+Alle
 
 **Referat:** 
 
 
 
-## Tirsdag - Vejledermøde
+## Tirsdag - Midsvejssiminar
 
 **Sted:** Ø29-508-2
 

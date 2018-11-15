@@ -7,7 +7,7 @@
 **Tidspunkt:** 11:00
 
 **Forberedelse:** 
-* Alle laver de punkter de er blevet tildelt til rapport. Frist søndag kl. 18
+* Alle laver de punkter de er blevet tildelt til rapport (se Kanban på github). Frist søndag kl. 18
 
 **Dagsorden:**
 * Forberede præsentation til midtvejsseminar

@@ -3,7 +3,7 @@
 ## Tirsdag - projektarbejde
 
 **Sted:** 
-* U26
+* Ø29-508-2 
 
 **Tidspunkt:** 11:00
 
@@ -23,7 +23,7 @@ Alle mand fremlægger - Steffen skriver feedback ned fra panelet
 
 ## Tirsdag - Midsvejssiminar
 
-**Sted:** Ø29-508-2
+**Sted:** U26
 
 **Tidspunkt:** 15:00
 

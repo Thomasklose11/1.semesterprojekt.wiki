@@ -2,8 +2,7 @@
 
 ## Tirsdag - projektarbejde
 
-**Sted:** 
-* Ø29-508-2 
+**Sted:** Ø29-508-2 
 
 **Tidspunkt:** 11:00
 

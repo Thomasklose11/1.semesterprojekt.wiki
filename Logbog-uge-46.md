@@ -33,7 +33,8 @@ Alle mand fremlægger - Steffen skriver feedback ned fra panelet
 Alle grupper på Jeppes hold fremlægger deres præsentation
 
 **Tilstede:** 
-Alle
+* Alle
+
 **Referat:**
 Præsentation gennemført.
 Steffen har lagt det feedback vi har fået for vores præsentation op i vores drev.

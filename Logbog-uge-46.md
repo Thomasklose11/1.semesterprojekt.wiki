@@ -11,30 +11,33 @@
 * Alle laver de punkter de er blevet tildelt til rapport. Frist søndag kl. 18
 
 **Dagsorden:**
+* Forberede præsentation til midtvejsseminar
 
 **Tilstede:**
 Alle
 
 **Referat:** 
 
-
+Præsentationen er klar.
+Alle mand fremlægger - Steffen skriver feedback ned fra panelet
 
 ## Tirsdag - Midsvejssiminar
 
 **Sted:** Ø29-508-2
 
-**Tidspunkt:** 
+**Tidspunkt:** 15:00
 
 **Forberedelse:** 
 
 
 **Dagsorden:**
-
+Alle grupper på Jeppes hold fremlægger deres præsentation
 
 **Tilstede:** 
-
+Alle
 **Referat:**
-
+Præsentation gennemført.
+Steffen har lagt det feedback vi har fået for vores præsentation op i vores drev.
 ## Fredag - Projektarbejde
 
 **Sted:** Ø29.508.2

@@ -1,6 +1,6 @@
 ## Uge 46
 
-## Tirsdag - projektarbejde
+## Tirsdag 13/11-18 - projektarbejde
 
 **Sted:** Ø29-508-2 
 
@@ -20,7 +20,7 @@ Alle
 Præsentationen er klar.
 Alle mand fremlægger - Steffen skriver feedback ned fra panelet
 
-## Tirsdag - Midsvejssiminar
+## Tirsdag 13/11-18 - Midsvejssiminar
 
 **Sted:** U26
 
@@ -37,7 +37,8 @@ Alle grupper på Jeppes hold fremlægger deres præsentation
 **Referat:**
 Præsentation gennemført.
 Steffen har lagt det feedback vi har fået for vores præsentation op i vores drev.
-## Fredag - Projektarbejde
+
+## Fredag 16/11-18 - Projektarbejde
 
 **Sted:** Ø29.508.2
 

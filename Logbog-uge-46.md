@@ -49,6 +49,6 @@ Steffen har lagt det feedback vi har fået for vores præsentation op i vores dr
 **Dagsorden:**
 * Rapportudkast skal være klar til aflevering.
 
-**Tilstede:**
+**Tilstede:** Alle
 
 **Referat:**

@@ -49,6 +49,8 @@ Steffen har lagt det feedback vi har fået for vores præsentation op i vores dr
 **Dagsorden:**
 * Rapportudkast skal være klar til aflevering.
 
-**Tilstede:** Alle
+**Tilstede:** Morten, Mathias, Rene og Thomas
 
 **Referat:**
+I dag fik gruppen færdiggjort rapportudkastet.
+Dagen i dag gik med at få tilføjet kildekoden og kigge/rette rapporten igennem.

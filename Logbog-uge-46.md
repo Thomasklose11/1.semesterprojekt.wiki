@@ -30,6 +30,7 @@ Alle mand fremlægger - Steffen skriver feedback ned fra panelet
 
 
 **Dagsorden:**
+
 Alle grupper på Jeppes hold fremlægger deres præsentation
 
 **Tilstede:** Alle

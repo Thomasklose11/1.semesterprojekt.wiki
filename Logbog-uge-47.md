@@ -41,7 +41,7 @@ Vi arbejder bla. på start menu, pause menu og det normale GUI når spillet kør
 Vi skal huske at have stage med ind i klassen.
 
 * Derefter gik vi igang med at snakke om rapporten.
-Den måde vi afleverede koden på skal være bedre, brug evt. latek.
+Den måde vi afleverede koden på skal være bedre, brug evt. latex.
 Link er ikke så relevant, det der er vigtigt er hvad linket linker til, det som er bag det. Skriv hvad linket linker til.
 Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.  
 

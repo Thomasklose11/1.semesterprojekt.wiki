@@ -26,7 +26,7 @@ Vi arbejder bla. på start menu, pause menu og det normale GUI når spillet kør
 
 **Sted:** Ø29-508-2
 
-**Tidspunkt:** 
+**Tidspunkt:** 14:05
 
 **Forberedelse:** 
 
@@ -34,9 +34,19 @@ Vi arbejder bla. på start menu, pause menu og det normale GUI når spillet kør
 **Dagsorden:**
 
 
-**Tilstede:** 
+**Tilstede:** Alle
 
 **Referat:**
+* Vi starter med at vise vejleder hvad vi har nået. Vi viser start menuen og pause menuen, og spørger om hjælp til hvordan man skifter scene/stage.
+Vi skal huske at have stage med ind i klassen.
+
+*Derefter gik vi igang med at snakke om rapporten.
+Den måde vi afleverede koden på skal være bedre, brug evt. latek.
+Link er ikke så relevant, det der er vigtigt er hvad linket linker til, det som er bag det. Skriv hvad linket linker til.
+Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.  
+
+_**Husk at tænk i lag deling, så vi får de forskellige elementer til at være mere selvstændige.** _
+
 
 ## Fredag - Projektarbejde
 

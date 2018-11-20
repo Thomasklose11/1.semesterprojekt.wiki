@@ -52,11 +52,11 @@ Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.
 
 **Sted:** Ø29.508.2
 
-**Tidspunkt:**
+**Tidspunkt:** 8:30
 
-**Forberedelse:** 
+**Forberedelse:** Morten laver nogle grafiske elementer.
 
-**Dagsorden:**
+**Dagsorden:** Se videre på GUI.
 
 **Tilstede:**
 

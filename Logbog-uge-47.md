@@ -15,6 +15,8 @@
 **Tilstede:** Alle
 
 **Referat:** 
+* Vi starter med at review kode lavet fra sidst.
+*
 
 
 

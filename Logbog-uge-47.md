@@ -15,8 +15,8 @@
 **Tilstede:** Alle
 
 **Referat:** 
-* Vi starter med at review kode lavet fra sidst.
-*
+* Vi starter med at review kode lavet mellem sidst og i dag.
+* Derefter fik vi snakket og tegnet skitser til hvordan GUI på vores spil skal se ud, så alle har samme ide.
 
 
 

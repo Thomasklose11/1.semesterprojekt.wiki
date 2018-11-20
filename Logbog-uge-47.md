@@ -40,7 +40,7 @@ Vi arbejder bla. på start menu, pause menu og det normale GUI når spillet kør
 * Vi starter med at vise vejleder hvad vi har nået. Vi viser start menuen og pause menuen, og spørger om hjælp til hvordan man skifter scene/stage.
 Vi skal huske at have stage med ind i klassen.
 
-*Derefter gik vi igang med at snakke om rapporten.
+* Derefter gik vi igang med at snakke om rapporten.
 Den måde vi afleverede koden på skal være bedre, brug evt. latek.
 Link er ikke så relevant, det der er vigtigt er hvad linket linker til, det som er bag det. Skriv hvad linket linker til.
 Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.  

@@ -60,4 +60,5 @@ Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.
 
 **Tilstede:** Thomas, Rene, Morten og Steffen
 
-**Referat:**
+**Referat:** Vi starter dagen med at review kode/grafik lavet fra sidst til nu. 
+* Derefter går vi igang med at kode quit knappen fra pause menuen, og få det kørene spils UI til at virke.

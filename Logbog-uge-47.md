@@ -58,7 +58,8 @@ Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.
 
 **Dagsorden:** Fortsætte med GUI.
 
-**Tilstede:** Thomas, Rene, Morten og Steffen
+**Tilstede:** Thomas, Rene, Morten og Steffen. (Mathias kom kl. 11)
 
 **Referat:** Vi starter dagen med at review kode/grafik lavet fra sidst til nu. 
 * Derefter går vi igang med at kode quit knappen fra pause menuen, og få det kørene spils UI til at virke.
+* Vi fik Menu knappe til at virke inde i spillets UI og vi fik quin knappen til at virke fra pause menuen. Vi fik også pilene man bevæger sig med til at virke. 

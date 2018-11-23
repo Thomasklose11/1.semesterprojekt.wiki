@@ -58,6 +58,6 @@ Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.
 
 **Dagsorden:** Se videre på GUI.
 
-**Tilstede:**
+**Tilstede:** Thomas, Rene, Morten og Steffen
 
 **Referat:**

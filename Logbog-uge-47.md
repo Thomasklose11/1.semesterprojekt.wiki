@@ -56,7 +56,7 @@ Den kode vi skal aflevere skal kunne downloades, og køre når man trykker play.
 
 **Forberedelse:** Morten laver nogle grafiske elementer.
 
-**Dagsorden:** Se videre på GUI.
+**Dagsorden:** Fortsætte med GUI.
 
 **Tilstede:** Thomas, Rene, Morten og Steffen
 

@@ -49,15 +49,19 @@ Intet
 * Java skal importere fonten som bruges af css.
 * Append fra PrintWriter librariet kan måske bruges til at skrive til tekstfil.
 
-## Fredag - Projektarbejde
+## Onsdag - Projektarbejde
 
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
+* 8:30
 
-**Forberedelse:** 
+**Forberedelse:**
+* Sprites til alle items
 
 **Dagsorden:**
+* Arbejde med koden
+* Code Review
 
 **Tilstede:**
 

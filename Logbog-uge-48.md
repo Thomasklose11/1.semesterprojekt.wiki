@@ -9,10 +9,14 @@
 **Tidspunkt:** 8:30
 
 **Forberedelse:** 
+* lave flere sprites til spillets GUI
 
 **Dagsorden:**
+* Code Review og Merge
+* Implementering
 
 **Tilstede:**
+* Alle
 
 **Referat:** 
 

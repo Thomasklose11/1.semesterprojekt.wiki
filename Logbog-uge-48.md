@@ -1,6 +1,6 @@
 # Gruppelog: Forslag til skabelon
 
-## *DATO OG UGE INDSÆTTES HER*
+## *Uge 48 27/11/2018*
 
 ## Tirsdag - Projektarbejde
 

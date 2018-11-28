@@ -64,5 +64,33 @@ Intet
 * Code Review
 
 **Tilstede:**
+* Alle
+
+**Referat:**
+* Merget Branches gennem code review
+* Arbejdet med highscore der bliver printet til en fil
+* Arbejdet med Question UI
+* Arbejdet med Bonus pickup
+* Arbejdet med mail
+* Arbejdet med mail afsending fra spillet
+* Arbejdet med output til tekstfeltet i GUI
+
+## Tirsdag - Projektarbejde
+
+**Sted:** Ø29.508.2
+
+**Tidspunkt:**
+* 8:30
+
+**Forberedelse:**
+* Alle GUI elementer
+* Banankage
+* 
+
+**Dagsorden:**
+* 
+
+**Tilstede:**
+
 
 **Referat:**

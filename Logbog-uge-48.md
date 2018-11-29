@@ -19,8 +19,9 @@
 * Alle
 
 **Referat:** 
-*
-
+* Billeder på rum
+* Inventory GUI
+* Menuer Forbedret
 
 ## Tirsdag - Vejledermøde
 

@@ -51,7 +51,7 @@ Intet
 
 ## Onsdag - Projektarbejde
 
-**Sted:** Ø29.508.2
+**Sted:** Ø20-603-2
 
 **Tidspunkt:**
 * 8:30
@@ -75,9 +75,9 @@ Intet
 * Arbejdet med mail afsending fra spillet
 * Arbejdet med output til tekstfeltet i GUI
 
-## Tirsdag - Projektarbejde
+## Torsdag - Projektarbejde
 
-**Sted:** Ø29.508.2
+**Sted:** Ø20-603-2
 
 **Tidspunkt:**
 * 8:30
@@ -85,12 +85,14 @@ Intet
 **Forberedelse:**
 * Alle GUI elementer
 * Banankage
-* 
+
 
 **Dagsorden:**
-* 
+* Code Review
 
 **Tilstede:**
-
+* Alle
 
 **Referat:**
+* Alt vi arbejde med onsdag virker og er merget sammen
+* Næsten alle sprites er addet

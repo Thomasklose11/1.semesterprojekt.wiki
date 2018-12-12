@@ -16,11 +16,11 @@ Færdiggørelse af spil
 **Tilstede:**
 
 **Referat:** 
--Tilføjet billeder til floor 2 & 3
--RoomCounteren bliver sendt til mail nu.
--Tekst prompt er rettet til
--Bonus++ er tilføjet, (mangler image)
--Xml er rettet i endscreen
+*Tilføjet billeder til floor 2 & 3
+*RoomCounteren bliver sendt til mail nu.
+*Tekst prompt er rettet til
+*Bonus++ er tilføjet, (mangler image)
+*Xml er rettet i endscreen
 
 **Tilstede:** 
 Morten, Mathias, Thomas og Rene

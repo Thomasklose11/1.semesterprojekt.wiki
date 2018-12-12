@@ -1,0 +1,41 @@
+# Gruppelog
+
+## Uge 50
+
+## Onsdag 12/12-18 - Projektarbejde
+
+**Sted:** Ø29-508-2
+
+**Tidspunkt:** 
+8.30
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Færdiggørelse af spil
+**Tilstede:**
+
+**Referat:** 
+-Tilføjet billeder til floor 2 & 3
+-RoomCounteren bliver sendt til mail nu.
+-Tekst prompt er rettet til
+-Bonus++ er tilføjet, (mangler image)
+-Xml er rettet i endscreen
+
+**Tilstede:** 
+Morten, Mathias, Thomas og Rene
+
+
+## Fredag - Projektarbejde
+
+**Sted:** Ø29.508.2
+
+**Tidspunkt:**
+
+**Forberedelse:** 
+
+**Dagsorden:**
+
+**Tilstede:**
+
+**Referat:**

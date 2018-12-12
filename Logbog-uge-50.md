@@ -21,6 +21,7 @@ Færdiggørelse af spil
 * Tekst prompt er rettet til
 * Bonus++ er tilføjet, (mangler image)
 * Xml er rettet i endscreen
+* Fakkel virker i mørke rum
 
 **Tilstede:** 
 Morten, Mathias, Thomas og Rene

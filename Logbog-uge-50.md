@@ -22,6 +22,7 @@ Færdiggørelse af spil
 * Bonus++ er tilføjet, (mangler image)
 * Xml er rettet i endscreen
 * Fakkel virker i mørke rum
+* Hat virker 
 
 **Tilstede:** 
 Morten, Mathias, Thomas og Rene

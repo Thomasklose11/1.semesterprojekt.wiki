@@ -27,11 +27,12 @@ Færdiggørelse af spil
 Morten, Mathias, Thomas og Rene
 
 
-## Fredag - Projektarbejde
+## Torsdag - Projektarbejde
 
 **Sted:** Ø29.508.2
 
 **Tidspunkt:**
+8.30
 
 **Forberedelse:** 
 

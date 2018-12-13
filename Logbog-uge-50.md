@@ -45,3 +45,17 @@ Morten Mathias og Rene
 * Font fra web tilføjet
 * Image i rum
 * Rettet små fejl som bliver fundet i spillet 
+
+## Fredag - Projektarbejde
+
+**Sted:** Ø29.508.2
+
+**Tidspunkt:**
+8.30
+
+**Forberedelse:** 
+
+**Dagsorden:**
+* Sidste test
+* Aflevering af kode
+**Tilstede:**

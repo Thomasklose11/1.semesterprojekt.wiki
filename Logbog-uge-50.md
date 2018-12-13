@@ -40,5 +40,8 @@ Morten, Mathias, Thomas og Rene
 **Dagsorden:**
 
 **Tilstede:**
-
+Morten Mathias og Rene
 **Referat:**
+* Font fra web tilføjet
+* Image i rum
+* Rettet små fejl som bliver fundet i spillet 

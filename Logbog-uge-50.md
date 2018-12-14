@@ -54,8 +54,17 @@ Morten Mathias og Rene
 8.30
 
 **Forberedelse:** 
-
+Få jar fil til at virke
 **Dagsorden:**
 * Sidste test
 * Aflevering af kode
+
+**Referat:** 
+* Få highscore til at virke i jar
+* Test test test
+* Aflevering af kode på Blackboard
+* Opdateret to-do Kanban i forhold til rapport
+* Fordelt opgaver
+
 **Tilstede:**
+Morten, Thomas, Mathias og Rene

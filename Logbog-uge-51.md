@@ -19,4 +19,5 @@ Vi har hver især skrevet en hovedtekst til rapporten.
 Morten, Rene, Steffen, Mathias og Thomas
 
 **Referat:** 
+* Vi mangler formidling og kommunikation på procesrapport
 

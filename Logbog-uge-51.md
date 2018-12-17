@@ -1,1 +1,21 @@
-.
+# Gruppelog
+
+## Uge 51
+
+## Mandag 17/12-18 - Projektarbejde
+
+**Sted:** Ø32-607-3
+
+**Tidspunkt:** 
+8.30
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Kigge på procesrapport
+
+**Tilstede:**
+Morten, Rene, Steffen, Mathias og Thomas
+
+**Referat:** 
+

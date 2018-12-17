@@ -13,7 +13,7 @@
 Vi har hver især skrevet en hovedtekst.
 
 **Dagsorden:** 
-*Kigge på procesrapport
+* Kigge på procesrapport
 
 **Tilstede:**
 Morten, Rene, Steffen, Mathias og Thomas

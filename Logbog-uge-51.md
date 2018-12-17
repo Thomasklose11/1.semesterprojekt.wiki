@@ -25,7 +25,7 @@ Vi har hver især skrevet en hovedtekst til rapporten.
 Morten, Rene, Steffen, Mathias og Thomas
 
 **Referat:** 
-* Procesrapporten er færdig bortset fra vi mangler vi mangler formidling og kommunikation
+* Procesrapporten er færdig bortset fra vi mangler formidling og kommunikation
 
 
 ## Tirsdag - Projektarbejde

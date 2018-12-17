@@ -21,3 +21,34 @@ Morten, Rene, Steffen, Mathias og Thomas
 **Referat:** 
 * Vi mangler formidling og kommunikation på procesrapport
 
+
+## Tirsdag - Projektarbejde
+
+**Sted:** Ø29-508-2
+
+**Tidspunkt:** 8:30
+
+**Forberedelse:** 
+
+**Dagsorden:**
+
+**Tilstede:**
+
+
+**Referat:** 
+
+## Tirsdag - Vejledermøde
+
+**Sted:** Ø29-508-2
+
+**Tidspunkt:** 
+14:30
+
+**Forberedelse:** 
+
+**Dagsorden:**
+
+**Tilstede:** 
+
+**Referat:**
+

@@ -11,9 +11,11 @@
 8.30
 
 **Status**
-*Koden er afleveret og rapportskrivning går i gang.
+
+Koden er afleveret og rapportskrivning går i gang.
 
 **Forberedelse:** 
+
 Vi har hver især skrevet en hovedtekst til rapporten.
 
 **Dagsorden:** 

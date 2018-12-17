@@ -10,7 +10,7 @@
 8.30
 
 **Forberedelse:** 
-Vi har hver især skrevet en hovedtekst.
+Vi har hver især skrevet en hovedtekst til rapporten.
 
 **Dagsorden:** 
 * Kigge på procesrapport

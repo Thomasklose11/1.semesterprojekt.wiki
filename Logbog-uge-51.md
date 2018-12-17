@@ -7,7 +7,7 @@
 **Sted:** Ø32-607-3
 
 **Tidspunkt:** 
-8.30
+* 8.30
 
 **Status**
 Koden er afleveret og rapportskrivning går i gang.

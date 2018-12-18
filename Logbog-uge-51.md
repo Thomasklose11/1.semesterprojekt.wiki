@@ -55,7 +55,10 @@ Morten, Rene, Steffen, Mathias og Thomas
 **Dagsorden:**
 * Spørg Jeppe om:
 Afgrænsning
-Logisk og kreativ tankegang
+
+Logisk og kreativ 
+
+tankegang
 
 **Tilstede:** 
 

@@ -80,7 +80,7 @@ heller link til en artikel og nøjs med at skrive kernen om artiklen evt. vedhæ
 
 Afgræsning: Skrives i diskussions afsnittet - hvad fik vi ikke med. hvis vi fik det med hvad kunne vi så gøre med det.
 
-Metoder: konstruktions metode. husk er komme ind på hvad de forskellige metoder er. Hvilke metoder bruger vi til at løse vores problemformulering.
+Metoder: konstruktions metode. husk at komme ind på hvad de forskellige metoder er. Hvilke metoder bruger vi til at løse vores problemformulering.
 
 Der er ikke noget som hedder del diskussion. Skriv diskussion i diskussions afsnittet. 
 

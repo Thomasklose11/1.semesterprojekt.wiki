@@ -60,6 +60,9 @@ Morten, Mathias, Rene, Steffen og Thomas
 * Afgrænsning og logisk og kreativ 
 * Spørg også om metoder
 * Spørg om vi skal have et diskussions afsnit i hovedteksten
+* Oversigt over kildekode
+* Centrale dele af koden
+* Designbindinger og designbeslutninger
 
 tankegang
 

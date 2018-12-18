@@ -88,12 +88,5 @@ Hovedteksten skal ikke kun handle om problemformuleringen, den kan handle om alt
 
 Oversigt over kilde: lav en oversigt over vores moduler/classer i form af et træ. Skriv hvilken package metoderne er i og beskriv hvad metoder gør.
 
-Designbindinger og designbeslutninger: Designbinding er krav som skal med. Designbeslutninger er hvordan skal projektet opdeles 
-
-
-
-
-
-
- 
+Designbindinger og designbeslutninger: Designbinding er krav som skal med. Designbeslutninger er hvordan skal projektet opdeles eller f.eks. vores projekt er lavdelt. Andet eksempel: e-mail data-samling. udvælg de beslutninger vi har lyst til at snakke om
 

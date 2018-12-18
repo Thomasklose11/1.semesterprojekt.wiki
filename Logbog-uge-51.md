@@ -37,8 +37,11 @@ Morten, Rene, Steffen, Mathias og Thomas
 **Forberedelse:** 
 
 **Dagsorden:**
+* Gruppen arbejdede hver især videre med rapporten
 
 **Tilstede:**
+
+Morten, Mathias, Rene, Steffen og Thomas
 
 
 **Referat:** 

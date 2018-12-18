@@ -53,6 +53,9 @@ Morten, Rene, Steffen, Mathias og Thomas
 **Forberedelse:** 
 
 **Dagsorden:**
+* Spørg Jeppe om:
+Afgrænsning
+Logisk og kreativ tankegang
 
 **Tilstede:** 
 

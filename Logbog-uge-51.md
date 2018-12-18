@@ -56,6 +56,7 @@ Morten, Mathias, Rene, Steffen og Thomas
 **Forberedelse:** 
 
 **Dagsorden:**
+* Inden Jeppe kommer skal gruppen kigge på spillets funktionelle og ikke-funktionelle krav
 * Spørg Jeppe om:
 * Afgrænsning og logisk og kreativ 
 * Spørg også om metoder

@@ -57,9 +57,11 @@ Morten, Mathias, Rene, Steffen og Thomas
 
 **Dagsorden:**
 * Spørg Jeppe om:
-Afgrænsning og logisk og kreativ 
+Afgrænsning og logisk og kreativ tankegang
+Oversigt over kildekode
+Centrale dele af koden
+Designbeslutninger og designbindinger
 
-tankegang
 
 **Tilstede:** 
 

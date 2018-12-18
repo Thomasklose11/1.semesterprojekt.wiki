@@ -72,3 +72,28 @@ tankegang
 
 **Referat:**
 
+Logisk tankegang skal skrives i indledning i stedet for
+
+Logisk og kreativ tankegang: brug Inductive reasoning
+
+heller link til en artikel og nøjs med at skrive kernen om artiklen evt. vedhæft som bilag.
+
+Afgræsning: Skrives i diskussions afsnittet - hvad fik vi ikke med. hvis vi fik det med hvad kunne vi så gøre med det.
+
+Metoder: konstruktions metode. husk er komme ind på hvad de forskellige metoder er. Hvilke metoder bruger vi til at løse vores problemformulering.
+
+Der er ikke noget som hedder del diskussion. Skriv diskussion i diskussions afsnittet. 
+
+Hovedteksten skal ikke kun handle om problemformuleringen, den kan handle om alt hvad vi synes var vigtigt. især processen
+
+Oversigt over kilde: lav en oversigt over vores moduler/classer i form af et træ. Skriv hvilken package metoderne er i og beskriv hvad metoder gør.
+
+Designbindinger og designbeslutninger: Designbinding er krav som skal med. Designbeslutninger er hvordan skal projektet opdeles 
+
+
+
+
+
+
+ 
+

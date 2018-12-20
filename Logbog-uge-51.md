@@ -136,5 +136,23 @@ Gruppen arbejder videre med de sidste punkter i rapporten:
 
 **Tilstede:**
 Morten, Rene, Mathias, Steffen og Thomas
+
 **Referat:**
 
+Diskussion er færdig.
+
+Konklusion er færdig.
+
+Perspektivering er færdig.
+
+Resume er færdig.
+
+Læsevejledning er færdig.
+
+## Fredag 21/12-18 - Projektarbejde
+
+**Sted:** Ø32-607-3
+
+**Tidspunkt:** 
+
+8.30

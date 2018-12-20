@@ -132,6 +132,8 @@ Gruppen arbejder videre med de sidste punkter i rapporten:
 
 -Resume
 
+-Læsevejledning
+
 **Tilstede:**
 Morten, Rene, Mathias, Steffen og Thomas
 **Referat:**

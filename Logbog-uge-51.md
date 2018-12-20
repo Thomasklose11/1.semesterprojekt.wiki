@@ -28,7 +28,7 @@ Morten, Rene, Steffen, Mathias og Thomas
 * Procesrapporten er færdig bortset fra vi mangler formidling og kommunikation
 
 
-## Tirsdag - Projektarbejde
+## Tirsdag 18/12-18 - Projektarbejde
 
 **Sted:** Ø29-508-2
 
@@ -48,7 +48,7 @@ Morten, Mathias, Rene, Steffen og Thomas
 
 Arbejdet med rapport
 
-## Tirsdag - Vejledermøde
+## Tirsdag 18/12-18 - Vejledermøde
 
 **Sted:** Ø29-508-2
 
@@ -93,7 +93,7 @@ Designbindinger og designbeslutninger: Designbinding er krav som skal med. Desig
 
 Vi fik feedback på vores arbejde af Jeppe og han sagde at vi havde grebet hovedtekster helt forkert an, fordi vi troede hovedteksterne skulle handle om problemformuleringen, men de skulle tage udgangspunkt i det vi selv synes var vigtigt at fortælle om i rapporten.
 
-## Onsdag- Projektarbejde
+## Onsdag 19/12-18- Projektarbejde
 
 **Sted:** Ø32-604-2
 
@@ -112,7 +112,7 @@ Morten, Mathias, Rene, Steffen og Thomas
 **Referat:**
 Alle hovedtekster er færdige nu
 
-## Torsdag- Projektarbejde
+## Torsdag 20/12-18 - Projektarbejde
 
 **Sted:** Ø32-603a-2
 

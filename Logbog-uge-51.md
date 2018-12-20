@@ -10,7 +10,7 @@
 
 8.30
 
-**Status**
+**Status:**
 
 Koden er afleveret og rapportskrivning går i gang.
 
@@ -169,4 +169,4 @@ Gruppen har fået til opgave at kontrollere hinanden arbejde
 
 **Referat:**
 
-**Status**
+**Status:**

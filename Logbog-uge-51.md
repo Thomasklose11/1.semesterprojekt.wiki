@@ -131,7 +131,8 @@ Gruppen arbejder videre med de sidste punkter i rapporten:
 -Litteraturliste 
 
 -Resume
-**Tilstede:**
 
+**Tilstede:**
+Morten, Rene, Mathias, Steffen og Thomas
 **Referat:**
 

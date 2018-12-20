@@ -46,6 +46,8 @@ Morten, Mathias, Rene, Steffen og Thomas
 
 **Referat:** 
 
+Arbejdet med rapport
+
 ## Tirsdag - Vejledermøde
 
 **Sted:** Ø29-508-2
@@ -66,9 +68,8 @@ Morten, Mathias, Rene, Steffen og Thomas
 * Centrale dele af koden
 * Designbindinger og designbeslutninger
 
-tankegang
-
 **Tilstede:** 
+Morten, Rene, Mathias, Steffen og Thomas
 
 **Referat:**
 

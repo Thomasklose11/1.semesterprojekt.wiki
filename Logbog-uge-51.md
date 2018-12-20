@@ -90,3 +90,48 @@ Oversigt over kilde: lav en oversigt over vores moduler/classer i form af et tr�
 
 Designbindinger og designbeslutninger: Designbinding er krav som skal med. Designbeslutninger er hvordan skal projektet opdeles eller f.eks. vores projekt er lavdelt. Andet eksempel: e-mail data-samling. udvælg de beslutninger vi har lyst til at snakke om
 
+Vi fik feedback på vores arbejde af Jeppe og han sagde at vi havde grebet hovedtekster helt forkert an, fordi vi troede hovedteksterne skulle handle om problemformuleringen, men de skulle tage udgangspunkt i det vi selv synes var vigtigt at fortælle om i rapporten.
+
+## Onsdag- Projektarbejde
+
+**Sted:** Ø32-604-2
+
+**Tidspunkt:** 8:30
+
+**Forberedelse:** 
+
+**Dagsorden:**
+* Afslutning af hovedtekster
+* Arbejde med diskussion
+* Lave kontrol af hinandens hovedtekster 
+
+**Tilstede:**
+Morten, Mathias, Rene, Steffen og Thomas
+
+**Referat:**
+Alle hovedtekster er færdige nu
+
+## Torsdag- Projektarbejde
+
+**Sted:** Ø32-603a-2
+
+**Tidspunkt:** 8:30
+
+**Forberedelse:** 
+
+**Dagsorden:**
+Gruppen arbejder videre med de sidste punkter i rapporten:
+
+-Diskussion
+
+-konklusion
+
+-Perspektivering
+
+-Litteraturliste 
+
+-Resume
+**Tilstede:**
+
+**Referat:**
+

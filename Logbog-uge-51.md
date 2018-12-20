@@ -121,6 +121,7 @@ Alle hovedtekster er færdige nu
 **Forberedelse:** 
 
 **Dagsorden:**
+
 Gruppen arbejder videre med de sidste punkter i rapporten:
 
 -Diskussion
@@ -160,6 +161,12 @@ Procesrapporten er færdig.
 
 8.30
 
-**Forberedelse**
+**Forberedelse:**
 
-**Dagsorden**
+Gruppen har fået til opgave at kontrollere hinanden arbejde
+
+**Dagsorden:**
+
+**Referat:**
+
+**Status**

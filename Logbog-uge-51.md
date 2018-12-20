@@ -150,6 +150,8 @@ Resume er færdig.
 
 Læsevejledning er færdig.
 
+Procesrapporten er færdig.
+
 ## Fredag 21/12-18 - Projektarbejde
 
 **Sted:** Ø32-607-3
@@ -157,3 +159,7 @@ Læsevejledning er færdig.
 **Tidspunkt:** 
 
 8.30
+
+**Forberedelse**
+
+**Dagsorden**

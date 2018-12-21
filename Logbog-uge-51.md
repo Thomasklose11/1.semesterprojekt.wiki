@@ -167,6 +167,12 @@ Gruppen har fået til opgave at kontrollere hinanden arbejde
 
 **Dagsorden:**
 
+**Tilstede**
+
+Morten, Rene, Mathias, Steffen og Thomas
+
+Litteraturliste er færdig.
+
 **Referat:**
 
 **Status:**

@@ -173,6 +173,10 @@ Morten, Rene, Mathias, Steffen og Thomas
 
 Litteraturliste er færdig.
 
-**Referat:**
+**Referat:** 
+
+Alle punkter i rapporten er færdig.
 
 **Status:**
+
+Rapporten er afleveret
